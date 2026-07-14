@@ -1,0 +1,449 @@
+location,location_id
+"Hoddesdon, Hertfordshire",1
+UK,2
+"Banbridge, County Down",3
+"Belfast, Northern Ireland",4
+"Hereford, Herefordshire",5
+"Winchester, Hampshire",6
+"London, UK",7
+"Sheffield, South Yorkshire",8
+"Fareham, Hampshire",9
+"Edinburgh Technopole, Milton Bridge",10
+"Newtownards, Ards",11
+"Cardiff County, Wales",12
+"Bristol, South West England",13
+"Peterborough, Eastern England",14
+"Camberley, Surrey",15
+"Rotherham, South Yorkshire",16
+"Hull, East Riding Of Yorkshire",17
+"Newcastle Upon Tyne, Tyne & Wear",18
+"Leeds, West Yorkshire",19
+"Chelmsford, Essex",20
+"Edinburgh, Scotland",21
+"Birmingham, West Midlands",22
+"Liverpool, Merseyside",23
+"Manchester, Greater Manchester",24
+"Glasgow, Scotland",25
+"Enderby, Leicester",26
+"Milton Keynes, Buckinghamshire",27
+"Reading, Berkshire",28
+"Wapping, East London",29
+"Eastleigh, Hampshire",30
+"Annesley, Nottingham",31
+"County Antrim, Northern Ireland",32
+"Woosehill, Wokingham",33
+"Gainsborough, Lincolnshire",34
+"Turweston, Brackley",35
+"Stepps, North Lanarkshire",36
+"Broadbottom, Hyde",37
+"Brighton, East Sussex",38
+"South West England, UK",39
+"Farringdon, Central London",40
+"Kirton End, Boston",41
+"Kingsfold, Horsham",42
+"Barnsley, South Yorkshire",43
+"Nottingham, Nottinghamshire",44
+"Northumberland, North East England",45
+"Chislehurst, South East London",46
+"Leicester, Leicestershire",47
+"Wigan, Greater Manchester",48
+"Bestwood Village, Nottingham",49
+"Watford, Hertfordshire",50
+"Netherton, Bootle",51
+"Daventry, Northamptonshire",52
+"Elstow, Bedford",53
+"Bedford, Bedfordshire",54
+"Monument, Central London",55
+"Balsall Heath, Birmingham",56
+"Leavesden, Watford",57
+"Normanton, West Yorkshire",58
+"Horsham, West Sussex",59
+"Ardwick, Manchester",60
+"Gloucestershire, South West England",61
+"South Croydon, South East London",62
+"Fareham Common, Fareham",63
+"Fenchurch St, Central London",64
+"Guildford, Surrey",65
+"Poolsbrook, Chesterfield",66
+"Holbeck, Leeds",67
+"East London, London",68
+"Shieldfield, Newcastle Upon Tyne",69
+"Leamington Spa, Warwickshire",70
+"Cambridge Heath, East London",71
+"Ormeau, Belfast",72
+"Hatfield, Hertfordshire",73
+"Hellandbridge, Bodmin",74
+"Bodmin, Cornwall",75
+"Kitts Green, Birmingham",76
+"Bromsgrove, Worcestershire",77
+"Stoke Prior, Bromsgrove",78
+"Boston, Lincolnshire",79
+"West Sussex, South East England",80
+"South West London, London",81
+"Litherland, Liverpool",82
+"Cross Green, Leeds",83
+"St Pancras, Central London",84
+"Northampton, Northamptonshire",85
+"Heeley, Sheffield",86
+"Snedshill, Telford",87
+"Swansea, Wales",88
+"Uxbridge, London",89
+"Oldham, Greater Manchester",90
+"Hanham, Bristol",91
+"Camperdown, Newcastle Upon Tyne",92
+"Hillingdon, Uxbridge",93
+"Hyde Park, Leeds",94
+"Llanpumsaint, Carmarthen",95
+"Healey, Rochdale",96
+"Grimsby, North East Lincolnshire",97
+"Conlig, Newtownards",98
+"Leatherhead, Surrey",99
+"Ilford, Essex",100
+"Andover, Hampshire",101
+"Old Catton, Norwich",102
+"Dundee, Scotland",103
+"Bankside, South East London",104
+"Warwick, Warwickshire",105
+"Whiteley, Fareham",106
+"Shirebrook, Mansfield",107
+"Leedon, Leighton Buzzard",108
+"Manchester Science Park, Manchester",109
+"Beanhill, Milton Keynes",110
+"Oxford, Oxfordshire",111
+"Kew, Richmond",112
+"Romford, Essex",113
+"Luton, Bedfordshire",114
+"Plymouth, South West England",115
+"Wolverhampton, West Midlands",116
+"Dartford, Kent",117
+"Woking, Surrey",118
+"Stevenage, Hertfordshire",119
+"Preston, Lancashire",120
+"Paisley, Renfrewshire",121
+"Glasgow City Centre, Glasgow",122
+"Burnley, Lancashire",123
+"Bradford, West Yorkshire",124
+"Derby, Derbyshire",125
+"Walsall, West Midlands",126
+"Hemel Hempstead, Hertfordshire",127
+"Harrogate, North Yorkshire",128
+"Worcester, Worcestershire",129
+"Rochdale, Greater Manchester",130
+"Doncaster, South Yorkshire",131
+"Kingston Upon Thames, South West London",132
+"Bournemouth, Dorset",133
+"Cambridge, Cambridgeshire",134
+"Crawley, West Sussex",135
+"York, North Yorkshire",136
+"Carlisle, Cumbria",137
+"Enfield, London",138
+"Redditch, Worcestershire",139
+"Warrington, Cheshire",140
+"Cannock, Staffordshire",141
+"Croydon, London",142
+"Marton-In-Cleveland, Middlesbrough",143
+"Harlow, Essex",144
+"Buxton, Derbyshire",145
+"Nuneaton, Warwickshire",146
+"Huddersfield, West Yorkshire",147
+"Darlington, County Durham",148
+"Coventry, West Midlands",149
+"Portsmouth, Hampshire",150
+"Macclesfield, Cheshire",151
+"Maidstone, Kent",152
+"Bath, Bath & N E Somerset",153
+"Ipswich, Suffolk",154
+"Southport, Merseyside",155
+"Basildon, Essex",156
+"Harrow, London",157
+"Barking, Essex",158
+"Dudley, West Midlands",159
+"Sutton Green, Guildford",160
+"Stockport, Greater Manchester",161
+"Hastings, East Sussex",162
+"Gloucester, Gloucestershire",163
+"Newport, Wales",164
+"Dagenham, Essex",165
+"Stoke-On-Trent, Staffordshire",166
+"Sittingbourne, Kent",167
+"St. Helens, Merseyside",168
+"Grays, Essex",169
+"Mansfield, Nottinghamshire",170
+"St. Albans, Hertfordshire",171
+"Chester, Cheshire",172
+"Swindon, Wiltshire",173
+"Aberdeen, Aberdeenshire",174
+"Norwich, Norfolk",175
+"Bolton Le Sands, Carnforth",176
+"Heathrow, Hounslow",177
+"Twickenham, London",178
+"Birkenhead, Merseyside",179
+"Bracknell, Berkshire",180
+"Gateshead, Tyne & Wear",181
+"West Bromwich, West Midlands",182
+"Blackpool, Lancashire",183
+"Wakefield, West Yorkshire",184
+"Lytham St. Annes, Lancashire",185
+"Tamworth, Staffordshire",186
+"Solihull, West Midlands",187
+"Rusholme, Manchester",188
+"Chichester, West Sussex",189
+"Tidworth, Wiltshire",190
+"Chaddesden, Derby",191
+"Pentrich, Ripley",192
+"Theatreland, Central London",193
+"Bow, East London",194
+"Egham, Surrey",195
+"Arlingham, Gloucester",196
+"Dickens Heath, Shirley",197
+"Charlton, Andover",198
+"Penwortham, Preston",199
+"Ash Vale, Aldershot",200
+"Pencarrow, Camelford",201
+"Hurworth Moor, Darlington",202
+"Beeston, Leeds",203
+"Marlston-Cum-Lache, Chester",204
+"Leamouth, East London",205
+"Marehay, Ripley",206
+"Ripley, Derbyshire",207
+"Holcot, Northampton",208
+"Grove, Leighton Buzzard",209
+"Lathbury, Newport Pagnell",210
+"Central London, London",211
+"Bolton, Greater Manchester",212
+"Poplar, East London",213
+"Saltwell, Gateshead",214
+"Coalville, Leicestershire",215
+"Charing Cross, Central London",216
+"Bentley, Doncaster",217
+"The City, Central London",218
+"Stratford-Upon-Avon, Warwickshire",219
+"Reedley, Burnley",220
+"Blythe Valley Park, Shirley",221
+"Diseworth, Derby",222
+"Springfield, Chelmsford",223
+"Falmer, Brighton",224
+"Broadgate, Central London",225
+"Tower Bridge, East London",226
+"Holyport, Maidenhead",227
+"Brickendon, Hertford",228
+"Broxbourne, Hertfordshire",229
+"Witney, Oxfordshire",230
+"The Park, Nottingham",231
+"Edinburgh City Centre, Edinburgh",232
+"Cheltenham Trade Park, Cheltenham",233
+"Burgh Heath, Tadworth",234
+"Hither Green, South East London",235
+"Brentford, West London",236
+"Westlakes Science & Technology Park, Moor Row",237
+"Cheltenham, Gloucestershire",238
+"Dungannon, County Tyrone",239
+"Woodside Estate, Dunstable",240
+"Herne Hill, South East London",241
+"Temple, Central London",242
+"Cardiff, Cardiff County",243
+"Newton Solney, Burton-On-Trent",244
+"Grangetown, Cardiff",245
+"Merseyside, North West England",246
+"South East London, London",247
+"Shendish, Hemel Hempstead",248
+"Canary Wharf, East London",249
+"Holborn, Central London",250
+"Hyde Park, West London",251
+"Livingston, West Lothian",252
+"Llandudno, Conwy County",253
+"Splott, Cardiff",254
+"Newbury, West Berkshire",255
+"Salford, Greater Manchester",256
+"Broadheath, Altrincham",257
+"Moorgate, Central London",258
+"Silverstone, Towcester",259
+"Barbican, Central London",260
+"Fleet Street, Central London",261
+"Knutsford, Cheshire",262
+"Easton, Bristol",263
+"Slough, Berkshire",264
+"Sutton Coldfield, West Midlands",265
+"Poole, Dorset",266
+"Telford, Shropshire",267
+"High Wycombe, Buckinghamshire",268
+"Bromley, South East London",269
+"Halifax, West Yorkshire",270
+"Gillingham, Kent",271
+"Barnet, Hertfordshire",272
+"Lincoln, Lincolnshire",273
+"Blackburn, Lancashire",274
+"Worthing, West Sussex",275
+"Eastbourne, East Sussex",276
+"Rayleigh, Essex",277
+"Exeter, Devon",278
+"Colchester, Essex",279
+"Southend-On-Sea, Essex",280
+"Chesterfield, Derbyshire",281
+"Basingstoke, Hampshire",282
+"Southampton, Hampshire",283
+"Warwickshire, West Midlands",284
+"Mytchett, Camberley",285
+"Broadstairs, Kent",286
+"Burton-On-Trent, Staffordshire",287
+"Bretton, Peterborough",288
+"South Normanton, Alfreton",289
+"Haywards Heath, West Sussex",290
+"Worcestershire, West Midlands",291
+"Redcliffe, Bristol",292
+"Farnborough, Hampshire",293
+"St. Neots, Cambridgeshire",294
+"Hoole, Chester",295
+"Carleton, Skipton",296
+"Combs, Stowmarket",297
+"Deritend, Birmingham",298
+"Farringdon, Exeter",299
+"Hursley, Winchester",300
+"Aldwych, Central London",301
+"Pampisford, Cambridge",302
+"Wytham, Oxford",303
+"Blackfriars, Central London",304
+"Victoria, South West London",305
+"Stenigot, Louth",306
+"Lea Bridge, East London",307
+"Oxford Circus, Central London",308
+"Oxford Airport, Kidlington",309
+"Totterdown, Bristol",310
+"Aldgate, Central London",311
+"Welwyn, Hertfordshire",312
+"Liverpool Street, Central London",313
+"North Mymms, Hatfield",314
+"Bletchley, Milton Keynes",315
+"West London, London",316
+"Wilmslow, Cheshire",317
+"Alderley Edge, Cheshire",318
+"Bagshot, Surrey",319
+"North West London, London",320
+"Chesterton, Cambridge",321
+"North London, London",322
+"Audley End, Saffron Walden",323
+"Caversham, Reading",324
+"Melton, Woodbridge",325
+"Chalvey, Slough",326
+"Saffron Walden, Essex",327
+"Carluke, South Lanarkshire",328
+"Stafford, Staffordshire",329
+"Laisterdyke, Bradford",330
+"Warmley, Bristol",331
+"Wick, Highland",332
+"Windsor, Windsor & Maidenhead",333
+"Londonderry, Derry",334
+"Cuckfield, Haywards Heath",335
+"Theale, Reading",336
+"Englefield, Reading",337
+"Woodbridge, Suffolk",338
+"West Midlands, UK",339
+"Epsom, Surrey",340
+"Scotland, UK",341
+"Fieldhead Business Centre, Bradford",342
+"West Kensington, West London",343
+"King's Newnham, Rugby",344
+"Hoxton, North London",345
+"Stratford, East London",346
+"Shepton Mallet, Somerset",347
+"Gillingham, Dorset",348
+"Hillhead, Glasgow City Centre",349
+"Ruddington, Nottingham",350
+"Beckenham, South East London",351
+"Piccadilly, West London",352
+"Soho, West London",353
+"Stockton-On-Tees, County Durham",354
+"Paddington, West London",355
+"Knowsley Industrial Park, Liverpool",356
+"Borough, South East London",357
+"West Yorkshire, Yorkshire And The Humber",358
+"Warminster, Wiltshire",359
+"St Lukes, Central London",360
+"Lobley Hill, Gateshead",361
+"Tyndalls Park, Bristol",362
+"The Ridgeway, Enfield",363
+"Braidwood, Carluke",364
+"Filton, Bristol",365
+"Rosemount, Londonderry",366
+"Durrington, Salisbury",367
+"South Bank, South East London",368
+"Hulme, Manchester",369
+"Bexley, Kent",370
+"Windsor Castle, Windsor",371
+"Cippenham, Slough",372
+"Northallerton, North Yorkshire",373
+"West Harlsey, Northallerton",374
+"Dallinghoo, Woodbridge",375
+"Surrey, South East England",376
+"Dunstable, Bedfordshire",377
+"Spitalfields, East London",378
+"Browns Wood, Milton Keynes",379
+"Ellerker, Brough",380
+"Worsbrough Common, Barnsley",381
+"Burbage, Hinckley",382
+"Hinckley, Leicestershire",383
+"Covent Garden, Central London",384
+"Yorkshire And The Humber, UK",385
+"County Tyrone, Northern Ireland",386
+"Reigate, Surrey",387
+"Skipton, North Yorkshire",388
+"Bridgend County, Wales",389
+"North West England, UK",390
+"Eastwood, Nottingham",391
+"London Gatwick Airport, Gatwick",392
+"Ballymena, Northern Ireland",393
+"Keynsham, Bristol",394
+"Ladywood, Birmingham",395
+"Longbridge, Warwick",396
+"Fulwood, Preston",397
+"Woodloes Park, Warwick",398
+"Dorset, South West England",399
+"Swinley, Wigan",400
+"Patterdown, Chippenham",401
+"Egerton, Bolton",402
+"Ocean Village, Southampton",403
+"Blackpool Airport, Blackpool",404
+"Bloomsbury, Central London",405
+"Angel, North London",406
+"Linford Wood, Milton Keynes",407
+"Amport, Andover",408
+"Salisbury, Wiltshire",409
+"Kensington, West London",410
+"Holgate, York",411
+"Hall Green, Birmingham",412
+"Corsham, Wiltshire",413
+"Town Centre, Telford",414
+"Hessle, East Riding Of Yorkshire",415
+"Hampshire, South East England",416
+"Bisham, Marlow",417
+"Duxford, Faringdon",418
+"Cowgate, Newcastle Upon Tyne",419
+"South Yorkshire, Yorkshire And The Humber",420
+"Vauxhall, South West London",421
+"Chiswick, West London",422
+"Waterloo, South East London",423
+"Whitefield, Manchester",424
+"Barnwood, Gloucester",425
+"Walkern, Hertfordshire",426
+"Brooklands, Sale",427
+"Bridgend, Bridgend County",428
+"Altrincham, Greater Manchester",429
+"Nantwich, Cheshire",430
+"Furness Abbey, Barrow-In-Furness",431
+"Stroud, Gloucestershire",432
+"Bassaleg, Newport",433
+"Padiham, Burnley",434
+"Stanley, Liverpool",435
+"Snarehill, Thetford",436
+"Abingdon, Oxfordshire",437
+"Dry Sandford, Abingdon",438
+"Docklands, East London",439
+"Binley, Coventry",440
+"Little Burstead, Billericay",441
+"Eastern England, UK",442
+"Barrow-In-Furness, Cumbria",443
+"Hadleigh, Benfleet",444
+"Askham Bryan, York",445
+"Nine Ashes, Ingatestone",446
+"Forest Moor, Knaresborough",447
+"East-The-Water, Bideford",448

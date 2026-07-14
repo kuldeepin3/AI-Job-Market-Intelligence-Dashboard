@@ -1,0 +1,47 @@
+skill_name,skill_id
+AWS,1
+Airflow,2
+Azure,3
+BigQuery,4
+Data Visualization,5
+Data Warehousing,6
+Databricks,7
+Deep Learning,8
+Docker,9
+ETL,10
+Excel,11
+GCP,12
+GenAI,13
+Git,14
+Hadoop,15
+Java,16
+JavaScript,17
+Kafka,18
+Kubernetes,19
+LLM,20
+LangChain,21
+Linux,22
+Looker,23
+Machine Learning,24
+MongoDB,25
+NLP,26
+NumPy,27
+Oracle,28
+Pandas,29
+Power BI,30
+PySpark,31
+PyTorch,32
+Python,33
+Qlik,34
+R,35
+Redshift,36
+SAS,37
+SQL,38
+SQL Server,39
+Scala,40
+Snowflake,41
+Spark,42
+Statistics,43
+Tableau,44
+TensorFlow,45
+dbt,46
